@@ -3,7 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { analyticsAPI } from "../services/api";
 
-// ── Animated counter ──────────────────────────────────────────────────────────
 function Counter({ target, suffix = "", duration = 2000 }) {
   const [val, setVal] = useState(0);
   const ref = useRef(false);
